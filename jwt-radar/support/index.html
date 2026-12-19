@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Help and contact options for JWT Radar." />
+    <meta name="theme-color" content="#f7f6ff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0b18" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/img/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon.png" />
+    <link rel="manifest" href="/img/site.webmanifest" />
+    <title>JWT Radar support | SHKODIAK.COM</title>
+    <script>
+      // Apply the stored theme before the first paint to avoid a flash. Mirrors applyThemeMode in theme-mode.ts.
+      try {
+        var mode = localStorage.getItem('theme')
+        var root = document.documentElement
+        var dark = mode === 'dark' || (mode !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+        if (mode === 'light' || mode === 'dark') root.setAttribute('data-theme', mode)
+        root.classList.add(dark ? 'dark' : 'light')
+        root.style.colorScheme = dark ? 'dark' : 'light'
+      } catch (error) {
+        // Storage can be blocked; the app falls back to the system theme.
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-CoBeCbM4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DwRVrFWv.css">
+      <link rel="canonical" href="https://www.shkodiak.com/jwt-radar/support/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="JWT Radar support" />
+    <meta property="og:description" content="Help and contact options for JWT Radar." />
+    <meta property="og:url" content="https://www.shkodiak.com/jwt-radar/support/" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;1d59dfa4a11347b4a4c78cb2c8c62c1d&quot;}"></script>
+  </body>
+</html>

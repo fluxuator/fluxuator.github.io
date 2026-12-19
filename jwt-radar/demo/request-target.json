@@ -1,0 +1,1 @@
+{ "ok": true, "note": "Static demo file. It ignores the Authorization header, so nothing is stored or verified." }
