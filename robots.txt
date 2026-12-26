@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Legal pages are crawlable on purpose, so crawlers can read their noindex, follow robots meta tag.
+# Each page sets its own indexing directive. The sitemap lists the indexable pages only.
+Sitemap: https://www.shkodiak.com/sitemap.xml
